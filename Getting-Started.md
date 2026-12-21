@@ -1,6 +1,8 @@
+[← Wiki home](Home)
+
 # Getting Started
 
-## Requirements
+## 1. Check requirements
 
 - Python 3.10 or later
 - [Ollama](https://ollama.com/) installed and running locally
@@ -13,7 +15,7 @@ ollama pull qwen2.5:3b
 ollama pull nomic-embed-text
 ```
 
-## Install and configure
+## 2. Install the application
 
 From the repository root, create and activate a virtual environment, then install the application dependencies:
 
@@ -27,7 +29,7 @@ Copy `.env.example` to `.env` if you want to change the local defaults. The app 
 
 See [Manual Indexing](Manual-Indexing) for ingestion details and [Configuration](Configuration) for settings.
 
-## Run locally
+## 3. Start the app
 
 Start one Uvicorn process from the repository root:
 
@@ -41,11 +43,11 @@ For development with automatic reload:
 venv\Scripts\python.exe -m uvicorn app.main:app --reload
 ```
 
-Use a single process. Do not add Uvicorn workers: ChromaDB `PersistentClient` is not safe for multiple application processes.
+> **Run a single process.** Do not add Uvicorn workers: ChromaDB `PersistentClient` is not safe for multiple application processes.
 
 - Chat UI: <http://127.0.0.1:8000>
 - API docs: <http://127.0.0.1:8000/docs>
 - Liveness: <http://127.0.0.1:8000/health/live>
 - Readiness: <http://127.0.0.1:8000/health/ready>
 
-See the [API Overview](API-Overview) for application endpoints.
+For ingestion, see [Manual Indexing](Manual-Indexing). API routes are listed in the [API Overview](API-Overview).

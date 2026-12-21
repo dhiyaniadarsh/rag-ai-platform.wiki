@@ -1,22 +1,39 @@
 # Samarth eGov AI
 
-Samarth eGov AI is a local-first retrieval-augmented chatbot for Samarth eGov PDF and DOCX manuals. It extracts page- and section-aware text, indexes chunks in ChromaDB, retrieves relevant context with cosine search and Maximal Marginal Relevance (MMR), and generates grounded responses with Ollama. The FastAPI app includes a browser chat UI, conversation history, citations, document preview, manual upload and re-indexing, and SSE streaming.
+> A local-first assistant for finding answers in Samarth eGov manuals.
 
-## Stack
+Samarth eGov AI indexes PDF and DOCX manuals, retrieves relevant passages, and generates grounded responses with Ollama. Its FastAPI app provides browser chat, conversation history, citations, document preview, manual upload and re-indexing, and SSE streaming.
 
-- FastAPI and Uvicorn
-- Ollama (`qwen2.5:3b` for chat, `nomic-embed-text` for embeddings)
-- ChromaDB with a persistent local cosine index
-- SQLite via SQLAlchemy (WAL mode)
-- PyMuPDF for PDF extraction; `python-docx` for DOCX extraction
-- Vanilla JavaScript frontend served by FastAPI
+## At a glance
 
-## Wiki pages
+| Area | Details |
+| --- | --- |
+| **Manuals** | PDF and DOCX |
+| **Retrieval** | ChromaDB cosine search, MMR, and hybrid retrieval settings |
+| **Chat** | Ollama with `qwen2.5:3b` |
+| **Embeddings** | Ollama with `nomic-embed-text` |
+| **Application** | FastAPI, Uvicorn, and a vanilla JavaScript frontend |
+| **Metadata** | SQLite via SQLAlchemy (WAL mode) |
 
-- [Getting Started](Getting-Started) — requirements, installation, and running locally
-- [Manual Indexing](Manual-Indexing) — ingesting manuals and the local stores
-- [API Overview](API-Overview) — endpoints, request example, and limits
-- [Configuration](Configuration) — demo settings and `.env` values
-- [Evaluation Benchmark](Evaluation-Benchmark) — retrieval benchmark setup and options
-- [Load Testing](Load-Testing) — exercising chat endpoints with parallel requests
-- [Tests](Tests) — running the test suite and generating Allure reports
+## Browse the wiki
+
+| Page | What you’ll find |
+| --- | --- |
+| [Getting Started](Getting-Started) | Requirements, installation, and local run commands |
+| [Manual Indexing](Manual-Indexing) | Ingestion, collection, and local storage details |
+| [API Overview](API-Overview) | Routes, a chat request example, and request limits |
+| [Configuration](Configuration) | Demo settings and common `.env` values |
+| [Evaluation Benchmark](Evaluation-Benchmark) | Benchmark format, metrics, and retrieval options |
+| [Load Testing](Load-Testing) | Parallel requests against chat endpoints |
+| [Tests](Tests) | Pytest and Allure commands |
+
+## Technology stack
+
+| Component | Technology |
+| --- | --- |
+| Web app | FastAPI and Uvicorn |
+| Language models | Ollama (`qwen2.5:3b`, `nomic-embed-text`) |
+| Vector index | ChromaDB with persistent local cosine index |
+| Document extraction | PyMuPDF for PDF; `python-docx` for DOCX |
+| Database | SQLite via SQLAlchemy |
+| Frontend | Vanilla JavaScript served by FastAPI |

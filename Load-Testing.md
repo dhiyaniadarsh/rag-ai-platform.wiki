@@ -1,12 +1,16 @@
+[← Wiki home](Home)
+
 # Load Testing
 
-With the server running, send parallel requests to the non-streaming endpoint:
+With the server running, send parallel requests to a chat endpoint. The script reports status counts, HTTP 429 responses, error rate, and p50/p95 latency.
+
+## Non-streaming chat
 
 ```powershell
 venv\Scripts\python.exe scripts/load_test.py --url http://127.0.0.1:8000/api/v1/chat --requests 20 --concurrency 8
 ```
 
-The script reports status counts, HTTP 429 responses, error rate, and p50/p95 latency. To test streaming, point it at the stream endpoint and add `--stream`:
+## Streaming chat
 
 ```powershell
 venv\Scripts\python.exe scripts/load_test.py --url http://127.0.0.1:8000/api/v1/chat/stream --stream --requests 20 --concurrency 8
