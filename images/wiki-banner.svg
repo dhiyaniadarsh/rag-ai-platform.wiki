@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="240" viewBox="0 0 1600 240" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1600" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101827"/>
+      <stop offset=".52" stop-color="#173B70"/>
+      <stop offset="1" stop-color="#6039A6"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="920" y1="10" x2="1510" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#57C7F3" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity=".08"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="240" rx="24" fill="url(#background)"/>
+  <circle cx="1290" cy="96" r="220" fill="url(#glow)"/>
+  <circle cx="1395" cy="126" r="136" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="1395" cy="126" r="94" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="1395" cy="126" r="50" fill="#fff" fill-opacity=".08"/>
+  <path d="M1040 240 1290 0h310v240h-560Z" fill="url(#dots)" opacity=".72"/>
+  <path d="M0 206c188-72 328-15 488-61 112-32 174-92 282-97" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+  <text x="88" y="106" fill="#fff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="1">SAMARTH EGOV AI</text>
+  <text x="91" y="151" fill="#D6E8FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="4">PROJECT WIKI  /  GUIDES &amp; REFERENCE</text>
+  <rect x="90" y="178" width="78" height="4" rx="2" fill="#67E8F9"/>
+</svg>

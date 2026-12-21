@@ -1,8 +1,10 @@
-[← Wiki home](Home)
+![Samarth eGov AI documentation banner](images/wiki-banner.svg)
 
 # Getting Started
 
-## 1. Check requirements
+> **Start here** — Install the local requirements, configure the models, and run the app.
+
+## Requirements
 
 - Python 3.10 or later
 - [Ollama](https://ollama.com/) installed and running locally
@@ -15,7 +17,7 @@ ollama pull qwen2.5:3b
 ollama pull nomic-embed-text
 ```
 
-## 2. Install the application
+## Install and configure
 
 From the repository root, create and activate a virtual environment, then install the application dependencies:
 
@@ -29,7 +31,7 @@ Copy `.env.example` to `.env` if you want to change the local defaults. The app 
 
 See [Manual Indexing](Manual-Indexing) for ingestion details and [Configuration](Configuration) for settings.
 
-## 3. Start the app
+## Run locally
 
 Start one Uvicorn process from the repository root:
 
@@ -43,11 +45,11 @@ For development with automatic reload:
 venv\Scripts\python.exe -m uvicorn app.main:app --reload
 ```
 
-> **Run a single process.** Do not add Uvicorn workers: ChromaDB `PersistentClient` is not safe for multiple application processes.
+Use a single process. Do not add Uvicorn workers: ChromaDB `PersistentClient` is not safe for multiple application processes.
 
 - Chat UI: <http://127.0.0.1:8000>
 - API docs: <http://127.0.0.1:8000/docs>
 - Liveness: <http://127.0.0.1:8000/health/live>
 - Readiness: <http://127.0.0.1:8000/health/ready>
 
-For ingestion, see [Manual Indexing](Manual-Indexing). API routes are listed in the [API Overview](API-Overview).
+See the [API Overview](API-Overview) for application endpoints.
