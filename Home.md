@@ -1,26 +1,22 @@
-# API Overview
+# Samarth eGov AI
 
-- `POST /api/v1/chat` — non-streaming chat response
-- `POST /api/v1/chat/stream` — SSE chat stream
-- `POST /chat` — legacy non-streaming chat route
-- `GET/POST /api/v1/conversations`, `GET/PATCH/DELETE /api/v1/conversations/{id}` — conversation management
-- `POST /api/v1/messages/{id}/feedback` — submit thumbs feedback and an optional comment
-- `GET /api/v1/documents` — list indexed manuals
-- `POST /api/v1/documents/upload` — upload a PDF or DOCX manual
-- `POST /api/v1/documents/ingest` — index manuals from `data/manuals/`
-- `POST /api/v1/documents/{filename}/reingest` — re-index one manual
-- `GET /api/v1/documents/{filename}/file` — retrieve a manual file
-- `DELETE /api/v1/documents/{filename}` — delete a manual and its vectors
-- `GET /api/v1/jobs/{job_id}` — check ingestion job progress
+Samarth eGov AI is a local-first retrieval-augmented chatbot for Samarth eGov PDF and DOCX manuals. It extracts page- and section-aware text, indexes chunks in ChromaDB, retrieves relevant context with cosine search and Maximal Marginal Relevance (MMR), and generates grounded responses with Ollama. The FastAPI app includes a browser chat UI, conversation history, citations, document preview, manual upload and re-indexing, and SSE streaming.
 
-Chat requests use an in-memory sliding-window limit per client IP. Ollama work is bounded by an async concurrency limiter; when the queue stays full past its wait limit, non-streaming chat returns HTTP 429 and streaming chat sends an SSE error event. Both limits are process-local and reset when the app restarts.
+## Stack
 
-Example non-streaming request:
+- FastAPI and Uvicorn
+- Ollama (`qwen2.5:3b` for chat, `nomic-embed-text` for embeddings)
+- ChromaDB with a persistent local cosine index
+- SQLite via SQLAlchemy (WAL mode)
+- PyMuPDF for PDF extraction; `python-docx` for DOCX extraction
+- Vanilla JavaScript frontend served by FastAPI
 
-```powershell
-curl.exe -X POST http://127.0.0.1:8000/api/v1/chat `
-  -H "Content-Type: application/json" `
-  -d '{"question":"How do I import students?"}'
-```
+## Wiki pages
 
-The local app URLs are listed on [Getting Started](Getting-Started).
+- [Getting Started](Getting-Started) — requirements, installation, and running locally
+- [Manual Indexing](Manual-Indexing) — ingesting manuals and the local stores
+- [API Overview](API-Overview) — endpoints, request example, and limits
+- [Configuration](Configuration) — demo settings and `.env` values
+- [Evaluation Benchmark](Evaluation-Benchmark) — retrieval benchmark setup and options
+- [Load Testing](Load-Testing) — exercising chat endpoints with parallel requests
+- [Tests](Tests) — running the test suite and generating Allure reports
