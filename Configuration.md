@@ -1,8 +1,10 @@
+![Samarth eGov AI documentation banner](images/wiki-banner.svg)
+
 # Configuration
 
-The `.env.example` demo defaults use `MIN_RELEVANCE_SCORE=0.60`, `CONTEXT_SCORE_MARGIN=0.0`, `MAX_HISTORY_CHARS=1000`, `OLLAMA_MAX_CONCURRENT=1`, and `OLLAMA_KEEP_ALIVE=24h`. Copy the file to `.env` and adjust these values for local runs.
+> **Quick setup** — The `.env.example` demo defaults use `MIN_RELEVANCE_SCORE=0.60`, `CONTEXT_SCORE_MARGIN=0.0`, `MAX_HISTORY_CHARS=1000`, `OLLAMA_MAX_CONCURRENT=1`, and `OLLAMA_KEEP_ALIVE=24h`. Copy the file to `.env` and adjust these values for local runs.
 
-Common `.env` settings and defaults:
+## Common settings
 
 | Setting | Default | Purpose |
 | --- | --- | --- |

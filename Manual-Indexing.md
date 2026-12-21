@@ -1,4 +1,10 @@
+![Samarth eGov AI documentation banner](images/wiki-banner.svg)
+
 # Manual Indexing
+
+> **Purpose** — Add source manuals to the local knowledge base and refresh their indexed content.
+
+## Ingest manuals
 
 Put manuals in `data/manuals/`, or upload them through the web UI after starting the app.
 
@@ -7,6 +13,8 @@ Run ingestion from the repository root:
 ```powershell
 python -m app.ingest
 ```
+
+## Storage and collection
 
 The app stores vectors in `chroma_db/` and document metadata in `data/samarth_ai.db`.
 

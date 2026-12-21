@@ -1,4 +1,8 @@
+![Samarth eGov AI documentation banner](images/wiki-banner.svg)
+
 # Getting Started
+
+> **Start here** — Install the local requirements, configure the models, and run the app.
 
 ## Requirements
 

@@ -1,4 +1,10 @@
+![Samarth eGov AI documentation banner](images/wiki-banner.svg)
+
 # Tests
+
+> **Purpose** — Run the automated suite and optionally generate a browsable Allure report.
+
+## Run the test suite
 
 Install the test tools and run the test suite:
 
@@ -6,6 +12,8 @@ Install the test tools and run the test suite:
 venv\Scripts\python.exe -m pip install -r requirements-test.txt
 venv\Scripts\python.exe -m pytest -v
 ```
+
+## Generate an Allure report
 
 To write Allure result files as well:
 
