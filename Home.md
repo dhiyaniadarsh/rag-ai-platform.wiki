@@ -4,6 +4,8 @@
 
 Samarth eGov AI is a local-first retrieval-augmented chatbot for Samarth eGov PDF and DOCX manuals. It extracts page- and section-aware text, indexes chunks in ChromaDB, retrieves relevant context with cosine search and Maximal Marginal Relevance (MMR), and generates grounded responses with Ollama. The FastAPI app includes a browser chat UI, conversation history, citations, document preview, manual upload and re-indexing, and SSE streaming.
 
+Use the guide index below or the sidebar to browse the project documentation.
+
 ## Explore the wiki
 
 | Guide | What you'll find |
@@ -18,9 +20,11 @@ Samarth eGov AI is a local-first retrieval-augmented chatbot for Samarth eGov PD
 
 ## Technology stack
 
-- FastAPI and Uvicorn
-- Ollama (`qwen2.5:3b` for chat, `nomic-embed-text` for embeddings)
-- ChromaDB with a persistent local cosine index
-- SQLite via SQLAlchemy (WAL mode)
-- PyMuPDF for PDF extraction; `python-docx` for DOCX extraction
-- Vanilla JavaScript frontend served by FastAPI
+| Layer | Technology |
+| --- | --- |
+| Web app | FastAPI and Uvicorn |
+| Language models | Ollama (`qwen2.5:3b` for chat, `nomic-embed-text` for embeddings) |
+| Vector index | ChromaDB with a persistent local cosine index |
+| Database | SQLite via SQLAlchemy (WAL mode) |
+| Document extraction | PyMuPDF for PDF; `python-docx` for DOCX |
+| Frontend | Vanilla JavaScript served by FastAPI |

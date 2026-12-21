@@ -1,5 +1,7 @@
 ![Samarth eGov AI documentation banner](images/wiki-banner.svg)
 
+[← Wiki home](Home)
+
 # Tests
 
 > **Purpose** — Run the automated suite and optionally generate a browsable Allure report.

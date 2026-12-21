@@ -1,5 +1,7 @@
 ![Samarth eGov AI documentation banner](images/wiki-banner.svg)
 
+[← Wiki home](Home)
+
 # API Overview
 
 > **At a glance** — Chat, conversation history, feedback, manual management, and ingestion job status.

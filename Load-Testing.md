@@ -1,5 +1,7 @@
 ![Samarth eGov AI documentation banner](images/wiki-banner.svg)
 
+[← Wiki home](Home)
+
 # Load Testing
 
 > **Purpose** — Check chat endpoint responsiveness and error rates under concurrent requests.

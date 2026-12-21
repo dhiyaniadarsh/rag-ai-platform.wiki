@@ -1,5 +1,7 @@
 ![Samarth eGov AI documentation banner](images/wiki-banner.svg)
 
+[← Wiki home](Home)
+
 # Evaluation Benchmark
 
 > **Purpose** — Measure retrieval quality against a curated set of manual questions.
